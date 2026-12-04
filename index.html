@@ -49,6 +49,11 @@
   .day-extra { margin-top: auto; align-self: flex-start; font-size: 12.5px; font-weight: 700; line-height: 1.25; padding: 5px 9px; border-radius: 8px; background: var(--accent2); color: var(--on-accent2); }
   .day.closed { opacity: .5; }
   .day.today::before { content: "Vandaag"; position: absolute; top: -12px; left: 12px; background: var(--fg); color: var(--bg); font: 800 11px var(--font-b); letter-spacing: .1em; text-transform: uppercase; padding: 3px 9px; border-radius: 6px; }
+  .gallery { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); gap: 14px; margin-bottom: 40px; }
+  .g-item { display: block; overflow: hidden; border-radius: 16px; background: var(--card); }
+  .g-item img { display: block; width: 100%; aspect-ratio: 3/2; object-fit: cover; transition: transform .5s ease; }
+  .g-item:hover img { transform: scale(1.05); }
+  @media (max-width: 700px) { .gallery { grid-template-columns: repeat(2, minmax(0,1fr)); gap: 10px; } }
   .albums { display: grid; grid-template-columns: 1fr 1fr; gap: 24px; }
   .album { position: relative; display: block; text-decoration: none; overflow: hidden; border-radius: var(--radius); }
   .album img { width: 100%; aspect-ratio: 16/10; object-fit: cover; background: var(--img-bg, #888); transition: transform .6s ease; }
@@ -298,6 +303,23 @@
 
   <section id="fotos"><div class="wrap">
     <div class="section-head reveal"><span class="eyebrow">Foto's</span><h2>Zo gaat het eraan toe.</h2><p>Bekijk de albums op onze Facebook-pagina.</p></div>
+    <div class="gallery">
+        <a class="g-item" href="images/galerij/2.jpg" target="_blank" rel="noopener"><img src="images/galerij/2-s.jpg" alt="De bar in 't Bonneke" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/4.jpg" target="_blank" rel="noopener"><img src="images/galerij/4-s.jpg" alt="Hoge tafels en de bar in 't Bonneke" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/7.jpg" target="_blank" rel="noopener"><img src="images/galerij/7-s.jpg" alt="Het bruine café met dartbord en speelautomaat" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/9.jpg" target="_blank" rel="noopener"><img src="images/galerij/9-s.jpg" alt="De tapkranen met speciaalbieren" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/10.jpg" target="_blank" rel="noopener"><img src="images/galerij/10-s.jpg" alt="Twee biertjes aan de bar" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/13.jpg" target="_blank" rel="noopener"><img src="images/galerij/13-s.jpg" alt="Het dartbord en de muur met platen" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/15.jpg" target="_blank" rel="noopener"><img src="images/galerij/15-s.jpg" alt="De feestzaal met de bar" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/17.jpg" target="_blank" rel="noopener"><img src="images/galerij/17-s.jpg" alt="De feestzaal met statafels" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/22.jpg" target="_blank" rel="noopener"><img src="images/galerij/22-s.jpg" alt="De feestzaal met blauw licht" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/24.jpg" target="_blank" rel="noopener"><img src="images/galerij/24-s.jpg" alt="De feestzaal met paars licht" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/31.jpg" target="_blank" rel="noopener"><img src="images/galerij/31-s.jpg" alt="De bar met schappen en tapkranen" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/32.jpg" target="_blank" rel="noopener"><img src="images/galerij/32-s.jpg" alt="Glazen en flessen achter de bar" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/35.jpg" target="_blank" rel="noopener"><img src="images/galerij/35-s.jpg" alt="De veranda met dartbord" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/39.jpg" target="_blank" rel="noopener"><img src="images/galerij/39-s.jpg" alt="De veranda met sfeerverlichting" loading="lazy"></a>
+        <a class="g-item" href="images/galerij/40.jpg" target="_blank" rel="noopener"><img src="images/galerij/40-s.jpg" alt="Bordjes met Brabantse spreuken" loading="lazy"></a>
+    </div>
     <div class="albums">
         <a class="album card reveal" href="https://www.facebook.com/dn.bonn/photos" target="_blank" rel="noopener">
           <img src="images/album-stappen.jpg" alt="Stappen bij D'n Bonn" loading="lazy">
