@@ -116,7 +116,7 @@
   .eyebrow { display: inline-flex; align-items: center; gap: 10px; font: 700 13px var(--font-b); letter-spacing: .14em; text-transform: uppercase; color: var(--violet); }
   .eyebrow::before { content: ""; width: 26px; height: 2px; background: currentColor; border-radius: 2px; }
   .hero { position: relative; min-height: 92svh; display: flex; align-items: flex-end; padding: 130px 0 72px; isolation: isolate; overflow: hidden; }
-  .hero-bg { position: absolute; inset: 0; z-index: -2; background: url("https://www.dn-bonn.nl/images/discotheek-dnbonn-reusel.jpg") center 40% / cover no-repeat, linear-gradient(135deg, #4a1a9e, #0e0820); transform: scale(1.04); }
+  .hero-bg { position: absolute; inset: 0; z-index: -2; background: url("images/hero.jpg") center 40% / cover no-repeat, linear-gradient(135deg, #4a1a9e, #0e0820); transform: scale(1.04); }
   .hero::after { content: ""; position: absolute; inset: 0; z-index: -1; background: linear-gradient(180deg, rgba(14,8,32,.55), rgba(14,8,32,.85) 80%, var(--bg)); }
   .hero h1 { font-size: clamp(42px, 8vw, 108px); font-weight: 800; max-width: 12ch; margin: 18px 0 22px; }
   .hero h1 em { font-style: normal; color: var(--violet); }
@@ -145,6 +145,8 @@
   .twin { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; }
   .twin .card { border-radius: var(--radius); padding: 34px; }
   .twin h3 { font-size: 28px; margin: 8px 0 10px; } .twin p { color: var(--muted); }
+  .twin .card { overflow: hidden; }
+  .twin .card-ph { display: block; width: calc(100% + 68px); max-width: none; margin: -34px -34px 22px; aspect-ratio: 16/10; object-fit: cover; }
   .twin .big { font: 800 14px var(--font-b); letter-spacing: .14em; text-transform: uppercase; color: var(--gold); }
   .alt-sec { background: var(--bg2); border-block: 1px solid var(--line); }
   .zaal-sec { background: #4a1a9e; border-radius: 32px; overflow: hidden; display: grid; grid-template-columns: 1fr 1fr; }
@@ -244,8 +246,8 @@
       <div class="section-head reveal"><span class="eyebrow">De zaak</span><h2>Vier plekken, één adres.</h2></div>
       <div class="spaces">
         <article class="space reveal"><div class="space-img"><img src="https://www.dn-bonn.nl/images/terras2.jpg" alt="Het terras" loading="lazy"></div><div class="space-body"><span class="tag">Buiten</span><h3>Terras</h3><p>Heerlijk uitrusten na een fietstocht door de Kempen, of gezellig afspreken met vrienden. Geniet van de Brabantse gezelligheid met een drankje en een hapje.</p></div></article>
-        <article class="space reveal"><div class="space-img"><img src="https://www.dn-bonn.nl/images/bonneke.jpg" alt="Het bruine café 't Bonneke" loading="lazy"></div><div class="space-body"><span class="tag">Bruin café</span><h3>'t Bonneke</h3><p>Hier schuif je aan voor een goed gesprek en een biertje. Aan de tap staan meerdere bieren, en mis je iets, vraag het gerust aan het personeel. De muziek staat lekker op de achtergrond.</p></div></article>
-        <article class="space reveal"><div class="space-img"><img src="https://www.dn-bonn.nl/images/bar.jpg" alt="De feestzaal, voorheen de discotheek" loading="lazy"></div><div class="space-body"><span class="tag">Nieuw</span><h3>Feestzaal</h3><p>Onze voormalige discotheek is omgebouwd tot feestzaal voor maximaal 120 gasten. Dé plek voor jouw verjaardag, jubileum of bedrijfsfeest.</p></div></article><article class="space reveal"><div class="space-img veranda-ph"><span>Foto volgt binnenkort</span></div><div class="space-body"><span class="tag">Feest &amp; sport</span><h3>Veranda</h3><p>Ook op de veranda kun je je feest geven. Bij sportavonden, zoals Formule 1 en voetbal, is het dé plek om samen te kijken.</p></div></article>
+        <article class="space reveal"><div class="space-img"><img src="images/bonneke.jpg" alt="Het bruine café 't Bonneke" loading="lazy"></div><div class="space-body"><span class="tag">Bruin café</span><h3>'t Bonneke</h3><p>Hier schuif je aan voor een goed gesprek en een biertje. Aan de tap staan meerdere bieren, en mis je iets, vraag het gerust aan het personeel. De muziek staat lekker op de achtergrond.</p></div></article>
+        <article class="space reveal"><div class="space-img"><img src="images/feestzaal-kaart.jpg" alt="De feestzaal, voorheen de discotheek" loading="lazy"></div><div class="space-body"><span class="tag">Nieuw</span><h3>Feestzaal</h3><p>Onze voormalige discotheek is omgebouwd tot feestzaal voor maximaal 120 gasten. Dé plek voor jouw verjaardag, jubileum of bedrijfsfeest.</p></div></article><article class="space reveal"><div class="space-img"><img src="images/veranda.jpg" alt="De veranda van D'n Bonn" loading="lazy"></div><div class="space-body"><span class="tag">Feest &amp; sport</span><h3>Veranda</h3><p>Ook op de veranda kun je je feest geven. Bij sportavonden, zoals Formule 1 en voetbal, is het dé plek om samen te kijken.</p></div></article>
       </div>
     </div>
   </section>
@@ -253,9 +255,9 @@
   <section>
     <div class="wrap">
       <div class="twin">
-        <div class="card reveal"><span class="big">Elke week</span><h3>Dartavond op donderdag</h3><p>Woensdag darten is gratis, donderdag is het competitie. Pijlen in de hand, een biertje op tafel.</p></div>
-        <div class="card reveal"><span class="big">Van de tap</span><h3>Meerdere bieren op de tap</h3><p>Bavaria én speciaalbieren, aangevuld met wijn, fris, mixdrankjes, sterke drank en shots. Bijna alles is te bestellen. Mis je iets? Vraag het gerust aan het personeel.</p></div>
-        <div class="card reveal"><span class="big">Sportavonden</span><h3>Veranda</h3><p>Bekend om de sportavonden: Formule 1, voetbal en meer. Kom gezellig kijken op de veranda, ook als je er je feest wilt geven.</p></div>
+        <div class="card reveal"><img class="card-ph" src="images/darten.jpg" alt="Het dartbord in 't Bonneke" loading="lazy"><span class="big">Elke week</span><h3>Dartavond op donderdag</h3><p>Woensdag darten is gratis, donderdag is het competitie. Pijlen in de hand, een biertje op tafel.</p></div>
+        <div class="card reveal"><img class="card-ph" src="images/tap.jpg" alt="Twee biertjes aan de bar" loading="lazy"><span class="big">Van de tap</span><h3>Meerdere bieren op de tap</h3><p>Bavaria én speciaalbieren, aangevuld met wijn, fris, mixdrankjes, sterke drank en shots. Bijna alles is te bestellen. Mis je iets? Vraag het gerust aan het personeel.</p></div>
+        <div class="card reveal"><img class="card-ph" src="images/veranda-sport.jpg" alt="De veranda met sfeerverlichting" loading="lazy"><span class="big">Sportavonden</span><h3>Veranda</h3><p>Bekend om de sportavonden: Formule 1, voetbal en meer. Kom gezellig kijken op de veranda, ook als je er je feest wilt geven.</p></div>
       </div>
     </div>
   </section>
@@ -263,7 +265,7 @@
   <section id="feest" style="padding-top:0">
     <div class="wrap">
       <div class="zaal-sec reveal">
-        <div class="zaal-photo"><img src="https://www.dn-bonn.nl/images/bar.jpg" alt="De feestzaal van D'n Bonn" loading="lazy" onerror="this.remove()"><div class="badge">120<small>gasten maximaal</small></div></div>
+        <div class="zaal-photo"><img src="images/feestzaal.jpg" alt="De feestzaal van D'n Bonn" loading="lazy"><div class="badge">120<small>gasten maximaal</small></div></div>
         <div class="zaal-body">
           <span class="eyebrow">Feestzaal</span>
           <h2>Jouw feest in onze nieuwe zaal.</h2>
@@ -298,11 +300,11 @@
     <div class="section-head reveal"><span class="eyebrow">Foto's</span><h2>Zo gaat het eraan toe.</h2><p>Bekijk de albums op onze Facebook-pagina.</p></div>
     <div class="albums">
         <a class="album card reveal" href="https://www.facebook.com/dn.bonn/photos" target="_blank" rel="noopener">
-          <img src="https://www.dn-bonn.nl/images/1185493_500599166695924_1723571368_n.jpg" alt="Stappen bij D'n Bonn" loading="lazy">
+          <img src="images/album-stappen.jpg" alt="Stappen bij D'n Bonn" loading="lazy">
           <div class="album-label"><h3>Stappen @ D'n Bonn</h3><small>Bekijk de foto's op Facebook →</small></div>
         </a>
         <a class="album card reveal" href="https://www.facebook.com/dn.bonn/photos" target="_blank" rel="noopener">
-          <img src="https://www.dn-bonn.nl/images/11000654_798502503572254_7008382119285902711_o.jpg" alt="Vrijdagavond event bij D'n Bonn" loading="lazy">
+          <img src="images/album-vrijdag.jpg" alt="Vrijdagavond event bij D'n Bonn" loading="lazy">
           <div class="album-label"><h3>Vrijdagavond Events</h3><small>Bekijk de foto's op Facebook →</small></div>
         </a>
       </div>
